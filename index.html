@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d18;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #0b1220;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #00c8ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 22px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: #00c8ff;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #00c8ff;
+        }
+
+        .hero p {
+            color: #aab4c5;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #00c8ff;
+            color: #07111d;
+            padding: 13px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 20px #00c8ff;
+        }
+
+        section {
+            padding: 75px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 32px;
+            margin-bottom: 25px;
+            color: #00c8ff;
+        }
+
+        section p {
+            color: #aab4c5;
+            line-height: 1.8;
+        }
+
+        .skills, .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #111c2e;
+            border: 1px solid #1d3650;
+            padding: 30px;
+            border-radius: 15px;
+            width: 220px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #00c8ff;
+        }
+
+        .card h3 {
+            color: #00c8ff;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #0b1220;
+            color: #aab4c5;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            section {
+                padding: 55px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MY PORTFOLIO.</div>
+
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Men haqimda</a>
+        <a href="#skills">Ko'nikmalar</a>
+        <a href="#projects">Loyihalar</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div>
+        <h1>Salom, men <span>Your Name</span></h1>
+        <p>Future Developer | Creative Thinker | Learner</p>
+        <a href="#about" class="btn">Men haqimda</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2>Men haqimda</h2>
+    <p>
+        Assalomu alaykum! Mening shaxsiy portfolio saytimga
+        xush kelibsiz. Men texnologiyalar va dasturlashga
+        qiziqaman. Hozirda web dasturlashni o'rganib,
+        yangi loyihalar ustida ishlayapman.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Ko'nikmalarim</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Web sahifa yaratish</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Sayt dizaynini yaratish</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Saytga interaktivlik qo'shish</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Loyihalarim</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>My Website</h3>
+            <p>Birinchi shaxsiy web saytim.</p>
+        </div>
+
+        <div class="card">
+            <h3>Future Project</h3>
+            <p>Yangi loyihalar tez orada!</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Your Name. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+</body>
+</html>
